@@ -1,0 +1,42 @@
+*{margin: 0;padding: 0;text-decoration: none;list-style-type: none;scroll-behavior: smooth;}
+body{font-family: 'Suit';}
+
+header{width: 100%; height: 25px;background: #C41E1E;position: fixed; z-index: 2;}
+nav{width: 1000px; margin: auto; display: flex; justify-content: space-between;}
+nav ul{width: 100%; display: flex; padding-top: 6px;}
+nav ul li{font-weight: 8; font-size: 10px; color: #ffffff;}
+nav ul li.bar{display: block; font-weight: 800; width: 83px; text-align: center;}
+
+.cont0{width: 100%; height: 100%; object-fit: cover; border-radius: 20px}
+
+.logo_1{position: absolute; width: 80%; left: 50%; top: 80%; transform: translate(-50%, -50%); z-index: 1;}
+
+.cont1{width: 100%; height: 225px;}
+.cont1 .wrap{width: 1000px; height: 100%; margin: auto; position: relative}
+.cont1 .wrap ul{width: 125px; height: 197px; margin-top: 18px;}
+.cont1 .wrap ul li.txt1{font-size: 50px; padding-top: 26.6px; position: absolute; left: 117%; top: 60%; transform: translateX(-50%); white-space: nowrap;}
+.cont1 .wrap ul li.txt2{font-size: 50px; padding-top: 26.6px; position: absolute; left: 80%; top: 140%; transform: translateX(-50%); white-space: nowrap;}
+.cont1 .wrap ul li.txt3{font-size: 18px; padding-top: 26.6px; position: absolute; left: 50%; top: 190%; transform: translateX(-50%); white-space: nowrap; text-align: left;}
+.cont1 .wrap ul li.txt4{font-size: 18px; padding-top: 26.6px; position: absolute; left: 110%; top: 190%; transform: translateX(-50%); white-space: nowrap; text-align: left;}
+.logo_2{position: absolute; width: 100%; left: 80%; top: 30%; transform: translate(-50%, -50%); z-index: 1;}
+.yuni{width: 500px; height: auto; position: absolute; left: -30%;}
+
+.txt1{color: #000000; letter-spacing: 8px; font-weight: 800;}
+.txt2{color: #555555; letter-spacing: 8px; font-weight: 800;}
+.txt3, .txt4{color: #555555; letter-spacing: 5px; line-height: 127%; font-weight: normal;}
+
+.cont2{width: 100%; height: auto; position: relative;}
+.cont2 .wrap{width: 1000px; height: 100vh; margin: auto; position: relative;}
+.cont2 .wrap ul li.txt5{font-size: 90px; padding-top: 26.6px; position: absolute; left: 0%; top: 70%; transform: translateX(-50%); white-space: nowrap;}
+.cont2 .wrap ul li.txt6{font-size: 30px; padding-top: 26.6px; position: absolute; left: 5%; top: 85%; transform: translateX(-50%); white-space: nowrap;}
+.cont2 .wrap ul li.txt7{font-size: 60px; padding-top: 26.6px; position: absolute; left: 50%; top: 100%; transform: translateX(-50%); white-space: nowrap;  text-align: left;}
+.cont2 .sticky{ width: 100%; height: calc(100vh - 25px); position: sticky; top: 25px; overflow: hidden; display: flex; align-items: center;}
+.cont2 .track{display: flex; align-items: center; gap: 80px;  padding: 0 calc((100vw - 500px) / 2); will-change: transform;}
+.cont2 .Pixelation{width: 500px; height: 600px; flex-shrink: 0; transform: scale(0.8); filter: blur(6px); transform: scale(0.8); opacity: 0.5;  transition: filter 0.5s ease, transform 0.5s ease, opacity 0.5s ease;}
+.cont2 .Pixelation img{width: 100%; height: 100%; object-fit: cover; display: block}
+.cont2 .Pixelation.active{ filter: blur(0); transform: scale(1); opacity: 1;}
+
+.txt5{color: #000000; letter-spacing: 8px; font-weight: 800;}
+.txt6{color: #555555; letter-spacing: 6px; line-height: 127%; font-weight: normal;}
+.txt7{color: #000000; letter-spacing: 8px; font-weight: 800;}
+
